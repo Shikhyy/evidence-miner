@@ -1,0 +1,22 @@
+{
+  "name": "evidence-miner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learning what evidence moves a forecast: tools and data from the Delphi evidence-mining competition",
+  "type": "module",
+  "scripts": {
+    "triage": "tsx mining/triage.ts",
+    "check-note": "tsx mining/check-note.ts",
+    "dataset": "tsx mining/dataset.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gensyn-ai/gensyn-delphi-sdk": "^2.4.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

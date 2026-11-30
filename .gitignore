@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+
+# Private working files: submitted note text, API results, hand labels, the evidence log
+evidence-log.jsonl
+notes/
+PLAN.md
+mining/data/
+mining/state/
+*.log
