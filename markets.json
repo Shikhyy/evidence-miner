@@ -1993,5 +1993,605 @@
       "settled": null,
       "categoryLabel": "Local-language sources"
     }
+  },
+  "0x554c5eaddb48582854d76a6fda7da4901eb4c507": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
+      "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
+      "delphiUrl": "https://delphi.fyi/market/67275b70-4d81-492f-a2e7-233c60a9b158",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.58644,
+        "no": 0.41356
+      },
+      "closesAt": "2026-12-06T01:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T01:40:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17750006",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:11.076Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time strictly less than 2:08:30, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z.\n- \"No\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time of 2:08:30 or greater, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z; or if the race is cancelled or no men's winner is officially declared by 2026-12-06T09:30:00.000Z.\n\nClarifications:\n- The finishing time used is the gun time (elapsed time from start to finish) of the first-place men's finisher, as reported in the official race results.\n- If official results are not yet published by the settlement start time due solely to a delay (not a cancellation or absence of a winner), the resolver should treat the market as unresolved rather than defaulting to 'No'.",
+      "dataSources": [
+        "https://hofu-yomiuri.jp",
+        "https://worldathletics.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
+      "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
+      "delphiUrl": "https://delphi.fyi/market/1ef1f597-b911-4496-907c-f0048a797106",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.476276,
+        "no": 0.523724
+      },
+      "closesAt": "2026-12-06T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T07:15:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17835750",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:53.956Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is strictly less than 2:12:00, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n- \"No\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is 2:12:00 or greater, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n\nClarifications:\n- The finishing time used is the official gun time (not chip time) for the women's overall winner as listed in the race's official results. If the official results published within the window mark a time as provisional or subsequently correct it before the settlement deadline, the corrected official time governs.",
+      "dataSources": [
+        "https://www.valenciaciudaddelrunning.com/en/marathon/",
+        "https://worldathletics.org/competition/calendar-results"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
+      "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+      "delphiUrl": "https://delphi.fyi/market/1f344980-5ce3-4870-b2e4-8a1e16b1329e",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.521015,
+        "no": 0.478985
+      },
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:08.923Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, McLaren ahead\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), McLaren's listed position is numerically lower (i.e. higher in the standings) than Red Bull Racing's listed position.\n- \"No, Red Bull ahead/race cancelled\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), Red Bull Racing's listed position is numerically lower (i.e. higher in the standings) than McLaren's listed position, or if the Abu Dhabi Grand Prix is cancelled or not held within the window and no updated final standings are published.\n\nClarifications:\n- The standings position used is the official finishing position (Pos.) listed on the formula1.com 2026 Teams' Standings page after the Abu Dhabi GP result is incorporated; in the event of a points tie, the position formula1.com assigns (which applies its own tiebreaker) is used as-is.",
+      "dataSources": [
+        "https://www.formula1.com/en/results/2026/team",
+        "https://www.espn.com/f1/standings/_/season/2026/type/constructors"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xf7a00109e33ade19b48217c3a8803df4bc070299": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
+      "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
+      "delphiUrl": "https://delphi.fyi/market/fbf349b1-cd90-413b-a926-f9a6f837d211",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.57027,
+        "no": 0.42973
+      },
+      "closesAt": "2026-12-06T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18635974",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:10.000Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first male finisher of the 2026 California International Marathon, held on December 6, 2026, has an official finishing time strictly less than 2:09:30, as recorded in official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n- \"No\": Wins if the race is cancelled, is not completed, produces no official male finisher, or the first male finisher's official finishing time is 2:09:30 or greater, with the official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n\nClarifications:\n- \"Official finishing time\" refers to the gun time or chip time designated as the official finishing time in the race's published results on runcim.org or myrace.ai. If the two sources differ, the time on runcim.org takes precedence as the race's primary official results site.",
+      "dataSources": [
+        "https://www.runcim.org",
+        "https://world-track.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
+      "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
+      "delphiUrl": "https://delphi.fyi/market/1433c416-5f52-4c9d-b96e-7597d04d38ca",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.468123,
+        "no": 0.531877
+      },
+      "closesAt": "2026-12-06T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19261250",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:07.846Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time strictly less than 2:25:00.\n- \"No\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time of 2:25:00 or greater.\n\nClarifications:\n- The finishing time used is the official gun time (or chip time if gun time is not published) for the first-place female finisher as shown in the official results on runcim.org or any credible results aggregator reporting the same official data.",
+      "dataSources": [
+        "https://www.runcim.org",
+        "https://www.worldathletics.org",
+        "https://www.usatf.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
+      "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
+      "delphiUrl": "https://delphi.fyi/market/3ffce305-8e2c-40ea-96d6-9aa47ffa4467",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.359644,
+        "no": 0.640356
+      },
+      "closesAt": "2026-12-06T16:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:06.768Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z lists Lucas Pinheiro Braathen in first place (rank 1).\n- \"No\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z does not list Lucas Pinheiro Braathen in first place (rank 1), including if the race was cancelled or no official result was published within the window.\n\nClarifications:\n- \"First place\" means the athlete assigned rank 1 in the official FIS result for this race; in the event of a tie for first, any athlete sharing rank 1 is considered a winner.",
+      "dataSources": [
+        "https://www.fis-ski.com/DB/alpine-skiing/results.html",
+        "https://www.fis-ski.com/DB/alpine-skiing/live.html"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
+      "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/c4fdbcf8-ef74-47cd-8922-3aa8e3af12c1",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.518854,
+        "no": 0.481146
+      },
+      "closesAt": "2026-12-07T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17270828",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:05.683Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, below 85 cm\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is strictly less than 85 cm, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n- \"No, 85 cm or above\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is 85 cm or greater, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n\nClarifications:\n- The reference reading is the official gauge measurement (in centimetres above gauge datum) published by PEGELONLINE for station KAUB (25700100) for the timestamp 2026-12-07T12:00:00Z. If no reading exists at exactly 12:00 UTC, use the closest available reading within 30 minutes of that time, selecting the one nearest to 12:00 UTC.\n- All water-level values are gauge readings in centimetres above the gauge datum (Pegelnullpunkt), consistent with the values published on PEGELONLINE, and are not water depth.",
+      "dataSources": [
+        "https://pegelonline.wsv.de/gast/pegelinformationen",
+        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json",
+        "https://www.wsv.bund.de"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
+      "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/1aa43c46-e3c3-4bc8-b5cb-1aef7d62b1cc",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.665883,
+        "no": 0.334117
+      },
+      "closesAt": "2026-12-08T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18785307",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:04.607Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
+      "dataSources": [
+        "https://water.noaa.gov/gauges/ciri2"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+      "delphiUrl": "https://delphi.fyi/market/901e6a3e-02c0-4980-ba3b-a544d88f9482",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.566479,
+        "no": 0.433521
+      },
+      "closesAt": "2026-12-09T06:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19125802",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:02.451Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+      "dataSources": [
+        "https://www.parlament.ch",
+        "https://www.swissinfo.ch",
+        "https://www.bk.admin.ch"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x64f61950532853d162d36b640098eaabaf750497": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x64f61950532853d162d36b640098eaabaf750497",
+      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+      "delphiUrl": "https://delphi.fyi/market/a3f25fca-5197-4139-8d41-ac302a3927bd",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.597171,
+        "no": 0.402829
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18888548",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:54.914Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+      "dataSources": [
+        "https://aviationweather.gov/metar/data"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x736881742146118313d7280fda6e396ec9a8fd92": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
+      "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
+      "delphiUrl": "https://delphi.fyi/market/7ae4c60e-813e-4483-8e50-0f72ecbc596c",
+      "category": "weather_energy_crops",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.479386,
+        "no": 0.520614
+      },
+      "closesAt": "2026-12-09T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18942873",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:03.530Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
+      "dataSources": [
+        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates/volcano-messages",
+        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+        "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
+        "https://volcanoes.usgs.gov/hans-public/vonas/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0xf04e9d35f967b78ba571683b042816c22fa1092c": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
+      "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
+      "delphiUrl": "https://delphi.fyi/market/cbd77d79-7a5f-41e9-b314-f60e5a15aa96",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.572421,
+        "no": 0.427579
+      },
+      "closesAt": "2026-12-09T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T17:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19358970",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:55.991Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Wesley So defeats R Praggnanandhaa in their 2026 Speed Chess Championship Round of 16 match, with the match completed and a winner declared strictly after 2026-12-02T12:31:47.334Z and at or before 2026-12-09T22:45:00.000Z.\n- \"No\": Wins if R Praggnanandhaa defeats Wesley So in their 2026 Speed Chess Championship Round of 16 match (completed within the same window), or if the match is not completed with a winner declared by 2026-12-09T22:45:00.000Z.\n\nClarifications:\n- \"Completed\" means the match has concluded and an official winner has been announced on Chess.com or confirmed by a credible chess news source within the resolution window. A match abandoned, postponed beyond 2026-12-09T22:45:00.000Z, or otherwise not finished does not satisfy \"Yes\".",
+      "dataSources": [
+        "https://www.chess.com/news",
+        "https://liquipedia.net/chess/Speed_Chess_Championship/2026"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xff127729d373c7c5b1b5b401a8fde2326d6d5817": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+      "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b634419d-8985-4818-a88b-756c856e494c",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.45692,
+        "no": 0.54308
+      },
+      "closesAt": "2026-12-09T22:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "15918020",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:01.373Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
+      "dataSources": [
+        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+        "https://dip.bundestag.de",
+        "https://www.bundestag.de/protokolle"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+      "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+      "delphiUrl": "https://delphi.fyi/market/2368076b-e9e0-49ed-872d-9d099efb1073",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.750415,
+        "no": 0.249585
+      },
+      "closesAt": "2026-12-10T21:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19532964",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:00.297Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+      "dataSources": [
+        "https://www.rada.gov.ua/en",
+        "https://zakon.rada.gov.ua/laws?lang=en"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x58bda109e93d175fb31a70af639fce2336e58503": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
+      "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/f37395ba-60b3-4ef5-8354-b80b70bc8da3",
+      "category": "releases_standards",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.447168,
+        "no": 0.552832
+      },
+      "closesAt": "2026-12-10T23:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16924660",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:58.144Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
+      "dataSources": [
+        "https://github.com/kubernetes/kubernetes/releases"
+      ],
+      "settled": null,
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
+      "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b984c38a-95eb-4f1a-89a5-549d1e0945ff",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.388075,
+        "no": 0.611925
+      },
+      "closesAt": "2026-12-10T23:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17709551",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:57.068Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
+      "dataSources": [
+        "https://www.swpc.noaa.gov/products/planetary-k-index",
+        "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+        "https://www.swpc.noaa.gov/products/station-k-and-indices"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x9b1f375767e95d217e86f187fd8ab429120ed251": {
+    "firstSeenAt": "2026-12-03T08:58:43.846Z",
+    "raw": {
+      "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
+      "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/8f297ad1-c72d-493e-bd6a-fe6bc1aee65f",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.471632,
+        "no": 0.528368
+      },
+      "closesAt": "2026-12-11T03:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T21:45:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "8597138",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:59.222Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Zürich Gemeinderat holds a final plenary vote on the 2027 city budget (Budgetvorlage 2027, Weisung 2026/487) strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, and that vote results in adoption (approval) of the budget.\n- \"No\": Wins if, strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, the Gemeinderat holds a final plenary vote on the 2027 city budget and rejects it, or if no such final vote takes place by 2026-12-11T03:00:00.000Z.\n\nClarifications:\n- \"Final vote\" means the conclusive plenary vote on the overall budget proposal (Schlussabstimmung), not a vote on individual budget amendments or committee recommendations.\n- The budget is considered adopted if a majority of voting members approve it in that final plenary vote.",
+      "dataSources": [
+        "https://www.gemeinderat-zuerich.ch/",
+        "https://www.gemeinderat-zuerich.ch/sitzungen/",
+        "https://www.nzz.ch/"
+      ],
+      "settled": null,
+      "categoryLabel": "Cities and local"
+    }
   }
 }
