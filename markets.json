@@ -2593,5 +2593,601 @@
       "settled": null,
       "categoryLabel": "Cities and local"
     }
+  },
+  "0x62139d409223b58e6e4cc2db9520df041f7d756c": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
+      "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/30f2cd0c-ca0c-4379-bd30-21f952f10400",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.345495,
+        "no": 0.654505
+      },
+      "closesAt": "2026-12-08T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18985859",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:51.696Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
+      "dataSources": [
+        "https://www.verfgh.nrw.de/aktuelles/pressemitteilungen/2026/13_261113/index.php",
+        "https://www.verfgh.nrw.de/"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
+      "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
+      "delphiUrl": "https://delphi.fyi/market/d56feb6b-1d73-4f9c-8611-c4b020241ac2",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.638315,
+        "no": 0.361685
+      },
+      "closesAt": "2026-12-08T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19589634",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:42:02.334Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
+      "dataSources": [
+        "https://www.aviationweather.gov/metar/data?ids=uuee+uuww&format=raw&date=0&hours=12"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+      "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+      "delphiUrl": "https://delphi.fyi/market/0cf7704b-7c24-46a5-9c31-266c9aa65684",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.572583,
+        "no": 0.427417
+      },
+      "closesAt": "2026-12-08T16:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17442704",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:47.448Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
+      "dataSources": [
+        "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+      "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+      "delphiUrl": "https://delphi.fyi/market/1a9a474a-9217-43a7-9d23-812fe1314d84",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.596812,
+        "no": 0.403188
+      },
+      "closesAt": "2026-12-08T17:15:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "13376649",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:42:01.268Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+      "dataSources": [
+        "https://bmrs.elexon.co.uk/demand-outturn",
+        "https://bmrs.elexon.co.uk/api-documentation"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
+      "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
+      "delphiUrl": "https://delphi.fyi/market/2ff89b1b-931a-485e-bc1e-1c2daa6c430e",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.321189,
+        "no": 0.678811
+      },
+      "closesAt": "2026-12-08T18:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "15058616",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:42:00.205Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is 33,000 MW or higher, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n- \"No\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is below 33,000 MW, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n\nClarifications:\n- The quantity is the \"real demand\" (actual demand, MW) series for the Spanish peninsular electricity system in REE's REData real-time demand dataset, at the 20:30 CET (UTC+1) timestamp, i.e. 19:30 UTC on 2026-12-08.\n- Compare the MW value directly to 33,000 MW; a value of exactly 33,000 MW counts as \"Yes\".",
+      "dataSources": [
+        "https://www.ree.es/en/operation/electricity-system/demand-and-production-curves-in-real-time",
+        "https://www.ree.es/es/apidatos",
+        "https://www.esios.ree.es/es/analisis/1293"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
+      "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
+      "delphiUrl": "https://delphi.fyi/market/2e1dc421-027f-41dd-8ec3-670cb63fbc88",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.66121,
+        "no": 0.33879
+      },
+      "closesAt": "2026-12-08T23:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T01:05:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18788717",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:54.881Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the CAISO current demand value for the 17:00 Pacific Time interval on December 8, 2026 (01:00 UTC on December 9, 2026), which falls strictly after 2026-12-04T12:01:36.819Z and at or before 2026-12-09T07:00:00.000Z, is 27,000 MW or higher.\n- \"No\": Wins if the CAISO current demand value for that same interval is below 27,000 MW.\n\nClarifications:\n- \"Current demand\" is the CAISO Today's Outlook system demand in MW (excluding pumping load and battery charging) for the interval at 17:00 Pacific Time (PST, UTC-8) on December 8, 2026, i.e. 01:00 UTC on December 9, 2026. Use the historical-date view or data for December 8, 2026; later data revisions do not change the interval being measured.\n- If the 5-minute data has no reading exactly at 17:00 PT, use the reading for the 5-minute interval beginning at 17:00 PT. Compare the value as published, without rounding up.",
+      "dataSources": [
+        "https://www.caiso.com/todays-outlook"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x6c588a25adc15fce65fd285c4d3842da68525842": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+      "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+      "delphiUrl": "https://delphi.fyi/market/01e19670-f69c-4157-931a-0a636b02cdf3",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.672759,
+        "no": 0.327241
+      },
+      "closesAt": "2026-12-09T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17446683",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:55.945Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
+      "dataSources": [
+        "https://alerta.ina.gob.ar/",
+        "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+        "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x4d7efd59cda97803a88ccc6a9b3efe188467f205": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+      "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+      "delphiUrl": "https://delphi.fyi/market/9160fdd0-513d-4cea-b811-7c1d86e0d432",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.42761,
+        "no": 0.57239
+      },
+      "closesAt": "2026-12-09T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18900282",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:57.009Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
+      "dataSources": [
+        "https://www.fipe.org.br/pt-br/indices/ipc/",
+        "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
+        "https://portalbrasil.net/indices/ipc_fipe/"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  "0xe5127be6d9168bb0227fd39431182bf56c1c2a14": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+      "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
+      "delphiUrl": "https://delphi.fyi/market/23c66c30-474b-4986-97be-50c021745683",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.308405,
+        "no": 0.691595
+      },
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "11802817",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:59.140Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
+      "dataSources": [
+        "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
+        "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
+        "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+      "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/88978e67-f749-4f29-898e-e61b696b0b7a",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.595786,
+        "no": 0.404214
+      },
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19491638",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:50.632Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+      "dataSources": [
+        "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
+        "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
+        "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+      "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/97de638f-e742-417d-b935-00f03c2e1b95",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.519825,
+        "no": 0.480175
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16428052",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:58.076Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+      "dataSources": [
+        "https://hads.ncep.noaa.gov/charts/MO.shtml"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x0ba8151e9fb470e69edd742753481e04e75fea78": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+      "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/0a85c681-07ee-4930-95d9-5aa288b9e35d",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.494162,
+        "no": 0.505838
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18278178",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:45.438Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+      "dataSources": [
+        "https://water.noaa.gov/gauges/vckm6",
+        "https://api.water.noaa.gov/nwps/v1/docs/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
+      "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/bd7e66a4-8020-4c51-83c7-81f5c6a90a3c",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.62586,
+        "no": 0.37414
+      },
+      "closesAt": "2026-12-09T17:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T21:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18545773",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:46.383Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:28:48.349Z and at or before 2026-12-10T01:30:00.000Z, Turner's \"Rome, from Mount Aventine\" is sold at the Sotheby's London Old Master & 19th Century Paintings Evening Auction on 9 December 2026 for a final price including buyer's premium and fees of £55,000,000 or more.\n- \"No\": Wins if, in that same interval, the painting is sold for a final price including buyer's premium and fees below £55,000,000, or is withdrawn, unsold (bought in), or postponed so that no sale of it occurs in that interval.\n\nClarifications:\n- The price is the final total paid by the buyer in pounds sterling (hammer price plus buyer's premium and fees), as published in Sotheby's official result for the lot; a hammer price alone does not count.\n- Price converted from another currency is not used; only the sterling total is compared against £55,000,000.",
+      "dataSources": [
+        "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+      "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/07a460b6-fe00-4f47-b823-6ef71fdd2de0",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.687844,
+        "no": 0.312156
+      },
+      "closesAt": "2026-12-09T21:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17967169",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:53.820Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
+      "dataSources": [
+        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+        "https://www.legiwatch.fr/loi/plf-2027/"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x30e56b064ccaf3447d626366d9e8c37153d9ae50": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
+      "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
+      "delphiUrl": "https://delphi.fyi/market/825d6487-5334-4b60-a6d8-97a38009f3d5",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.41947,
+        "no": 0.58053
+      },
+      "closesAt": "2026-12-10T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19333264",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:49.572Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
+      "dataSources": [
+        "https://sussex.news/top-post/withdean-community-swimming-pool/47428/",
+        "https://brightontimes.co.uk/withdean-swimming-pool-cabinet-decision/"
+      ],
+      "settled": null,
+      "categoryLabel": "Cities and local"
+    }
+  },
+  "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
+      "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
+      "delphiUrl": "https://delphi.fyi/market/38f41a5c-219f-4109-a9b3-3e7324400106",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.421264,
+        "no": 0.578736
+      },
+      "closesAt": "2026-12-10T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17990265",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:48.510Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:22:02.383Z and at or before 2026-12-10T20:00:00.000Z, the UN Security Council adopts a resolution renewing or extending the 1591 (2005) Sudan sanctions regime on 10 December 2026 (UTC) with all 15 members voting in favor (15-0-0).\n- \"No\": Wins if \"Yes\" does not occur, including if no such renewal resolution is adopted on 10 December 2026 (UTC) within that interval, or if one is adopted that day with any member voting against, abstaining, or not voting in favor.\n\nClarifications:\n- Renewal means a Security Council resolution that extends the sanctions measures (arms embargo, travel ban, assets freeze) and/or the mandate of the Panel of Experts assisting the 1591 Sudan Sanctions Committee. Adoption by consensus without a recorded vote counts as unanimous only if the meeting record or press release states it was adopted unanimously.\n- A renewal adopted on any date other than 10 December 2026 (UTC) does not satisfy \"Yes\".",
+      "dataSources": [
+        "https://main.un.org/securitycouncil/en/sanctions/1591",
+        "https://press.un.org/en/2026/sc16351.doc.htm",
+        "https://www.securitycouncilreport.org/un-documents/sudan/"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x1c2edbe360c3ff90bd68f35db4f887f724502175": {
+    "firstSeenAt": "2026-12-04T15:39:22.752Z",
+    "raw": {
+      "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
+      "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
+      "delphiUrl": "https://delphi.fyi/market/9f175540-71e1-4df0-b9f1-3db4f40b56f9",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.528613,
+        "no": 0.471387
+      },
+      "closesAt": "2026-12-11T04:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17802630",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:52.759Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:15:58.349Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts a motion increasing the Municipal Accommodation Tax rate from 6% to 8.5% in a recorded vote with at least 21 members voting in favour.\n- \"No\": Wins if no such vote with at least 21 votes in favour occurs in that interval, including because Council does not vote on the increase, rejects it, or approves it with fewer than 21 votes in favour.\n\nClarifications:\n- The window is the point of the question: only a Council vote held within it counts; the earlier Executive Committee consideration (Item 2027.EX1.3) and the 2024 Council vote do not count.\n- The vote counts if the approved rate is 8.5% (effective date may be any date, including March 1, 2027); a rate other than 8.5% does not satisfy \"Yes\".\n- Votes on amendments or on separate items do not count; only the vote adopting the increase counts, and if Council votes on it more than once, the final adopting vote in the window is used.",
+      "dataSources": [
+        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3",
+        "https://www.toronto.ca/council"
+      ],
+      "settled": null,
+      "categoryLabel": "Cities and local"
+    }
   }
 }
