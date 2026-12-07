@@ -3189,5 +3189,595 @@
       "settled": null,
       "categoryLabel": "Cities and local"
     }
+  },
+  "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+      "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/5b7e32cb-3cb1-483f-9a56-176049306add",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.529017,
+        "no": 0.470983
+      },
+      "closesAt": "2026-12-09T11:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19392925",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:47.123Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
+      "dataSources": [
+        "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
+        "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
+      "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/e38a6905-32e2-4980-928f-c089f26a0ad0",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.490922,
+        "no": 0.509078
+      },
+      "closesAt": "2026-12-09T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17324912",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:30.766Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:20:54.169Z and at or before 2026-12-09T12:00:00.000Z, the Knesset plenum passes in third (final) reading a bill repealing the 2025 Judicial Selection Committee law, with at least 61 MKs voting in favor.\n- \"No\": Wins if no such repeal passes in third (final) reading with at least 61 votes in favor within that same interval.\n\nClarifications:\n- The \"2025 Judicial Selection Committee law\" is Basic Law: The Judiciary (Amendment No. 4), passed by the Knesset in March 2025, which changed the composition of the Judicial Selection Committee. A repeal includes a bill that cancels the amendment in full or restores the committee's pre-amendment composition.\n- Passage in preliminary, first, or second reading alone does not count; only the third (final) reading vote counts.",
+      "dataSources": [
+        "https://main.knesset.gov.il/activity/plenum/votes/pages/vote.aspx?voteid=43884",
+        "https://knessetvotes.org/en/bills"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
+      "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
+      "delphiUrl": "https://delphi.fyi/market/8f6d6f8b-9aa7-4261-b4df-01c5668f5a0e",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.377035,
+        "no": 0.622965
+      },
+      "closesAt": "2026-12-09T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18990749",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:31.858Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag's final vote (third reading) on the cross-party bill introducing an opt-out organ donation rule (Widerspruchsregelung, Drucksache 21/7570) takes place strictly after 2026-12-07T12:19:50.877Z and at or before 2026-12-10T00:00:00.000Z, and the officially recorded count of yes votes (Ja-Stimmen) is 320 or more.\n- \"No\": Wins if that final vote takes place in the same interval and the officially recorded count of yes votes is 319 or fewer, or if no final vote on that bill takes place in that interval.\n\nClarifications:\n- Only yes votes (Ja-Stimmen) count; no votes, abstentions, and non-voting members are excluded.\n- If the final vote is a recorded roll-call (namentliche Abstimmung), use its yes total; a vote on a competing bill or motion, or on an earlier reading, does not count.",
+      "dataSources": [
+        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0xa843db14258eab8ed1bdd069e91e853eec1525ed": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
+      "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/65023eee-fe9e-4f18-a88f-093b0443de85",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.591451,
+        "no": 0.408549
+      },
+      "closesAt": "2026-12-09T17:15:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "10672633",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:46.034Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:44:38.415Z and at or before 2026-12-10T01:15:00.000Z, Elexon Insights Solution (BMRS) publishes an INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026.\n- \"No\": Wins if no INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026 is published in that interval (the published value is below 39,700 MW).\n\nClarifications:\n- INDO is the Initial National Demand Outturn (half-hour average MW, national level) from the Elexon Insights Solution \"Initial National Demand outturn (INDO)\" dataset. Settlement period 36 on 9 December 2026 (GMT, no clock change) covers 17:30–18:00 UTC.\n- The window is the point of the question: the INDO value must be published inside the stated interval, and a value of exactly 39,700 MW counts as 39,700 MW or more.\n- If the INDO value for this period is revised after first publication within the interval, the latest value published at or before 2026-12-10T01:15:00.000Z is used.",
+      "dataSources": [
+        "https://bmrs.elexon.co.uk/api-documentation",
+        "https://bmrs.elexon.co.uk/demand",
+        "https://developer.data.elexon.co.uk/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0xb0313f249bda379c8871c27184b86d9401aaa172": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+      "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
+      "delphiUrl": "https://delphi.fyi/market/f2191d31-610a-46a5-b176-9893c9616cd6",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.487046,
+        "no": 0.512954
+      },
+      "closesAt": "2026-12-10T02:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17784959",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:44.946Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
+      "dataSources": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
+      "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
+      "delphiUrl": "https://delphi.fyi/market/fb198d10-0d2f-41f6-859c-215b3ee19696",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.605572,
+        "no": 0.394428
+      },
+      "closesAt": "2026-12-10T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "15357987",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:43.857Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
+      "dataSources": [
+        "https://dtinews.dantri.com.vn/vietnam-today/vietnam-cuts-fuel-prices-for-seventh-straight-session-20261203150025547.htm"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  "0x22776b52a93a908defa2ef7f106e6aca839372a9": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
+      "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/d9425137-e682-437c-a2c8-cd7e2bdc2ef3",
+      "category": "releases_standards",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.778218,
+        "no": 0.221782
+      },
+      "closesAt": "2026-12-10T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16706902",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:42.768Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
+      "dataSources": [
+        "https://github.com/kubernetes/kubernetes/releases",
+        "https://releasebot.io/updates/kubernetes"
+      ],
+      "settled": null,
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
+      "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/89387563-6f2a-46fa-a80f-650d62a46c72",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.612626,
+        "no": 0.387374
+      },
+      "closesAt": "2026-12-10T08:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:32.948Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
+      "dataSources": [
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
+      "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/aadd50b4-903a-4f3b-a179-af7461812330",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.391336,
+        "no": 0.608664
+      },
+      "closesAt": "2026-12-10T11:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17703301",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:40.591Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FUT Esports wins the PGL Major Singapore playoff quarter-final Bo3 against Natus Vincere, with the series concluding strictly after 2026-12-07T11:58:37.687Z and at or before 2026-12-10T19:45:00.000Z.\n- \"No\": Wins if Natus Vincere wins that quarter-final Bo3 against FUT Esports within the same interval, or if FUT Esports and Natus Vincere do not play each other in a completed quarter-final series within that interval (for example, the match is cancelled or one team is replaced), or if the series is won by a team other than FUT Esports.\n\nClarifications:\n- The question asks only about the FUT Esports vs Natus Vincere quarter-final series scheduled for Dec 10, 2026; the winner is the team that wins the series (Bo3), including by forfeit or disqualification as recorded in the official bracket.\n- Results of other matches or earlier stages do not count.",
+      "dataSources": [
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  "0x92de723b5305ec3256dab11b1bd0a8dff993c07c": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
+      "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b4247a11-0c05-4e28-9442-cae28dcb6128",
+      "category": "releases_standards",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.671106,
+        "no": 0.328894
+      },
+      "closesAt": "2026-12-10T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "10951402",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:39.503Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Drupal core version 12.0.0 (a stable release, not alpha, beta or rc) is published as a release on drupal.org strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z.\n- \"No\": Wins if no stable Drupal core 12.0.0 release is published on drupal.org in that interval (strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z).\n\nClarifications:\n- Pre-releases such as 12.0.0-alpha1, 12.0.0-beta1 and 12.0.0-rc1 do not count; only the tag 12.0.0 counts.\n- The release time is the publication timestamp of 12.0.0 on the drupal.org Drupal core release page, expressed in UTC.",
+      "dataSources": [
+        "https://www.drupal.org/about/core/policies/core-release-cycles/schedule"
+      ],
+      "settled": null,
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  "0x4191a2c015de3bd64338f5188a797667b5c57556": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
+      "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
+      "delphiUrl": "https://delphi.fyi/market/ba8fc010-2e44-4b39-9433-588b02c8d5d1",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.536215,
+        "no": 0.463785
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19034090",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:41.681Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:57:00.766Z and at or before 2026-12-10T20:30:00.000Z, USDA publishes a Weekly Export Sales report for the week ending December 3, 2026 showing 2026/27 marketing-year US corn net sales greater than 1,450,000 metric tons.\n- \"No\": Wins if, in that same interval, USDA publishes that report and the 2026/27 US corn net sales figure is 1,450,000 metric tons or less, or USDA does not publish that report within that interval.\n\nClarifications:\n- The quantity is the \"Net Sales\" figure for current marketing year (2026/27) corn for the week ending December 3, 2026, in the initial release for that week, in metric tons; next-marketing-year (2027/28) sales are excluded and later revisions do not count.",
+      "dataSources": [
+        "https://www.fas.usda.gov/programs/export-sales-reporting-program",
+        "https://apps.fas.usda.gov/esrqs/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
+      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
+      "delphiUrl": "https://delphi.fyi/market/27e2e194-6dda-46a9-805e-5d7aa9e0f510",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.561285,
+        "no": 0.438715
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16153794",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:37.319Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:06:55.105Z and at or before 2026-12-10T20:30:00.000Z, and shows less than 15.7% of Illinois in D2 (Severe Drought) or worse (D2-D4).\n- \"No\": Wins if that map is not published within that interval, or is published within that interval and shows 15.7% or more of Illinois in D2-D4.\n\nClarifications:\n- The quantity is the Illinois \"D2-D4\" cumulative percent-area figure for the \"Current\" row of the U.S. Drought Monitor's Illinois state drought conditions table for the map valid December 8, 2026, compared to the 15.7% threshold without rounding beyond the published two decimals.\n- Only the first publication of the December 8, 2026 map counts; later revisions or maps valid on other dates do not.",
+      "dataSources": [
+        "https://droughtmonitor.unl.edu/About.aspx"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
+      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
+      "delphiUrl": "https://delphi.fyi/market/d7c2a4a1-c366-4a10-accd-e11561c74010",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.555256,
+        "no": 0.444744
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17391150",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:36.217Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:08:28.838Z and at or before 2026-12-10T20:30:00.000Z, and its Mississippi statistics show D3-D4 area of 68.4% or more.\n- \"No\": Wins if that map is not published within that interval, or it is published and its Mississippi D3-D4 area is below 68.4%.\n\nClarifications:\n- The quantity is the percent of Mississippi's area in Extreme (D3) or Exceptional (D4) drought (the cumulative \"D3-D4\" column in the USDM Mississippi state statistics) for the map valid December 8, 2026. The value is compared as published, to the reported precision, with no rounding beyond that.",
+      "dataSources": [
+        "https://www.drought.gov/states/mississippi",
+        "https://www.plantmaps.com/interactive-mississippi-drought-monitor-map.php"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
+      "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/a01e18e2-abc6-49e9-8ea8-7b53c733512e",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.767074,
+        "no": 0.232926
+      },
+      "closesAt": "2026-12-10T13:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16239275",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:29.797Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if BLS publishes the November 2026 CPI release strictly after 2026-12-07T12:31:41.903Z and at or before 2026-12-10T21:30:00.000Z, and the 12-month all-items CPI-U increase reported in it is 3.7% or more.\n- \"No\": Wins if BLS publishes the November 2026 CPI release in that same window and the reported 12-month all-items CPI-U increase is below 3.7%, or if BLS does not publish the November 2026 CPI release in that window.\n\nClarifications:\n- The measured quantity is the headline 12-month percentage change in the all-items CPI-U, not seasonally adjusted, as stated in the initial BLS November 2026 CPI release, rounded to one decimal place as published. Later revisions or corrections are ignored.",
+      "dataSources": [
+        "https://www.bls.gov/cpi/news.htm",
+        "https://www.bls.gov/bls/news-release/cpi.htm"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
+      "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
+      "delphiUrl": "https://delphi.fyi/market/8f653e77-6799-40cc-9dd2-7bcf282c209d",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.430703,
+        "no": 0.569297
+      },
+      "closesAt": "2026-12-10T22:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19039520",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:34.037Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
+      "dataSources": [
+        "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1201",
+        "https://www.parlament.gv.at/aktuelles"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
+      "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/f8c5ffb6-6968-45c4-b821-70da86068887",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.725879,
+        "no": 0.274121
+      },
+      "closesAt": "2026-12-10T23:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16595858",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:38.411Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
+      "dataSources": [
+        "https://www.ceicdata.com/en/korea/trade-statistics-first-10-days"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  "0x26dd6a5627377f11510607ddb0ee92f961717c23": {
+    "firstSeenAt": "2026-12-07T22:38:39.862Z",
+    "raw": {
+      "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
+      "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
+      "delphiUrl": "https://delphi.fyi/market/c1a292d7-086c-4d93-bc98-fe718e1d688c",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.501037,
+        "no": 0.498963
+      },
+      "closesAt": "2026-12-11T04:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18075792",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:35.128Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:11:34.777Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts recommendation 4 of agenda item 2027.EX1.3 (approving implementation of the commercial parking levy) in a recorded vote with at least 19 votes in favour.\n- \"No\": Wins if \"Yes\" does not occur, including because Council does not adopt the recommendation in that interval, defers or refers the item, adopts it with fewer than 19 votes in favour, or rejects it.\n\nClarifications:\n- The question's deadline of Dec 10, 2026 11:59 PM ET corresponds to 2026-12-11T04:59:00.000Z; the window is the whole point of the question, so only a Council vote taken within it counts.\n- Adoption of the recommendation as amended by Council still counts as adoption, provided it still approves implementing the commercial parking levy; the vote count is the number of \"Yes\" votes recorded on the vote adopting the recommendation (or the item containing it).",
+      "dataSources": [
+        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
+      ],
+      "settled": null,
+      "categoryLabel": "Cities and local"
+    }
   }
 }
